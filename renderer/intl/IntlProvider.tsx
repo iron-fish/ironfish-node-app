@@ -17,6 +17,7 @@ import Ukrainian from "./compiled-locales/uk-UA.json";
 import Chinese from "./compiled-locales/zh-CN.json";
 import Indonesian from "./compiled-locales/id-ID.json";
 import Javanese from "./compiled-locales/jv-ID.json";
+import Persian from "./compiled-locales/fa-IR.json";
 import { LOCALES, DEFAULT_LOCALE } from "./intl-constants";
 
 export type Locales = (typeof LOCALES)[number];
@@ -79,6 +80,8 @@ export function IntlProvider({ children }: { children: React.ReactNode }) {
         return Indonesian;
       case "jv-ID":
         return Javanese;
+      case "fa-IR":
+        return Persian;
       default:
         return English;
     }
