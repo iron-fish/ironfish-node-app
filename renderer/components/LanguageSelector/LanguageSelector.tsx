@@ -27,6 +27,9 @@ const messages = defineMessages({
   langJavanese: {
     defaultMessage: "Bahasa Jawa",
   },
+  langPersian: {
+    defaultMessage: "Persian",
+  },
   chooseLanguage: {
     defaultMessage: "Choose your language",
   },
@@ -84,12 +87,17 @@ const languageOptionsMap: {
     ownLanguageLabel: "Bahasa Jawa",
     value: "jv-ID",
   },
+  "fa-IR": {
+    message: messages.langPersian,
+    ownLanguageLabel: "فارسی",
+    value: "fa-IR",
+  },
 };
 
 const languageOptions = Object.values(languageOptionsMap);
 
 const localeSchema = z.object({
-  language: z.enum(["en-US", "es-MX", "zh-CN", "id-ID", "ru-RU", "uk-UA", "jv-ID"]),
+  language: z.enum(["en-US", "es-MX", "zh-CN", "id-ID", "ru-RU", "uk-UA", "jv-ID", "fa-IR"]),
 });
 
 export function LanguageSelector() {

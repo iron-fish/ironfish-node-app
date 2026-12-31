@@ -7,5 +7,6 @@ export const LOCALES = [
   "ru-RU",
   "uk-UA",
   "jv-ID",
+  "fa-IR",
 ] as const;
 export type Locale = (typeof LOCALES)[number];
